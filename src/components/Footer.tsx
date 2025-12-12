@@ -33,6 +33,7 @@ const Footer: React.FC = () => {
                   <li><Link to="/gallery" className="text-gray-300 hover:text-accent-400 transition-colors">Gallery</Link></li>
                   <li><Link to="/faq" className="text-gray-300 hover:text-accent-400 transition-colors">FAQ's</Link></li>
                   <li><Link to="/contact" className="text-gray-300 hover:text-accent-400 transition-colors">Contact</Link></li>
+                  <li><a href="/sitemap.xml" className="text-gray-300 hover:text-accent-400 transition-colors">Sitemap</a></li>
                 </ul>
               </div>
 

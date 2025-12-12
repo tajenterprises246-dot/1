@@ -23,19 +23,61 @@ const Landing: React.FC = () => {
     });
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Form submission logic would go here
-    setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 5000);
+    
+    try {
+      const response = await fetch('https://formspree.io/f/xeoyvzed', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      if (response.ok) {
+        setIsSubmitted(true);
+        setFormData({
+          name: '',
+          phone: ''
+        });
+        setTimeout(() => setIsSubmitted(false), 5000);
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('There was an error submitting your form. Please try again or call us directly.');
+    }
   };
 
-  const handlePopupSubmit = (e: React.FormEvent) => {
+  const handlePopupSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Popup form submission logic would go here
-    setIsSubmitted(true);
-    setShowPopup(false);
-    setTimeout(() => setIsSubmitted(false), 5000);
+    
+    try {
+      const response = await fetch('https://formspree.io/f/xeoyvzed', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData),
+      });
+
+      if (response.ok) {
+        setIsSubmitted(true);
+        setShowPopup(false);
+        setFormData({
+          name: '',
+          phone: ''
+        });
+        setTimeout(() => setIsSubmitted(false), 5000);
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (error) {
+      console.error('Error submitting form:', error);
+      alert('There was an error submitting your form. Please try again or call us directly.');
+    }
   };
 
   const benefits = [
@@ -172,7 +214,7 @@ const Landing: React.FC = () => {
                   </motion.div>
                 )}
 
-                <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-4">
+                <form onSubmit={handleSubmit} action="https://formspree.io/f/xeoyvzed" method="POST" className="space-y-3 sm:space-y-4">
                   <div>
                     <input
                       type="text"
@@ -278,7 +320,7 @@ const Landing: React.FC = () => {
                 </motion.div>
               )}
 
-              <form onSubmit={handleSubmit} className="space-y-4">
+              <form onSubmit={handleSubmit} action="https://formspree.io/f/xeoyvzed" method="POST" className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <div>
                     <input
@@ -483,7 +525,7 @@ const Landing: React.FC = () => {
               
               {/* Form Content */}
               <div className="p-4 sm:p-6">
-                <form onSubmit={handlePopupSubmit} className="space-y-3 sm:space-y-4">
+                <form onSubmit={handlePopupSubmit} action="https://formspree.io/f/xeoyvzed" method="POST" className="space-y-3 sm:space-y-4">
                   <div>
                     <label htmlFor="popup-name" className="block text-sm font-medium text-gray-700 mb-1">
                       Full Name *
