@@ -41,7 +41,7 @@ const ArticlePage: React.FC = () => {
     "@type": "Article",
     "headline": article.title,
     "description": article.seoDescription,
-    "image": `https://jara-safety-nets.vercel.app${article.image}`,
+    "image": `https://tajsafetynets.in${article.image}`,
     "author": {
       "@type": "Person",
       "name": article.author
@@ -54,7 +54,7 @@ const ArticlePage: React.FC = () => {
     "dateModified": article.publishDate,
     "mainEntityOfPage": {
       "@type": "WebPage",
-        "@id": `https://jara-safety-nets.vercel.app/blog/${article.slug}`
+        "@id": `https://tajsafetynets.in/blog/${article.slug}`
     },
     "articleSection": "Safety Nets",
     "wordCount": article.content.split(' ').length
@@ -82,21 +82,22 @@ const ArticlePage: React.FC = () => {
       <Helmet>
         <title>{article.seoTitle}</title>
         <meta name="description" content={article.seoDescription} />
+        <meta name="keywords" content={article.seoKeywords ? article.seoKeywords.join(', ') : `${article.title}, safety nets, invisible grills, cloth hangers, Taj Enterprises & Safety Nets, Hyderabad, Banjara Hills, Jubilee Hills, Gachibowli, HITEC City, Secunderabad, Kondapur, Madhapur, Begumpet, Ameerpet, Kukatpally, Miyapur, Chandanagar, Serilingampally, Manikonda, Financial District, Nanakramguda, Kokapet, Tellapur, Raidurg`} />
         <meta name="author" content={article.author} />
         
         {/* Open Graph / Facebook */}
         <meta property="og:type" content="article" />
         <meta property="og:title" content={article.title} />
         <meta property="og:description" content={article.excerpt} />
-        <meta property="og:image" content={`https://jara-safety-nets.vercel.app${article.image}`} />
-        <meta property="og:url" content={`https://jara-safety-nets.vercel.app/blog/${article.slug}`} />
+        <meta property="og:image" content={`https://tajsafetynets.in${article.image}`} />
+        <meta property="og:url" content={`https://tajsafetynets.in/blog/${article.slug}`} />
         <meta property="og:site_name" content="Taj Enterprises & Safety Nets" />
         
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={article.title} />
         <meta name="twitter:description" content={article.excerpt} />
-        <meta name="twitter:image" content={`https://jara-safety-nets.vercel.app${article.image}`} />
+        <meta name="twitter:image" content={`https://tajsafetynets.in${article.image}`} />
         
         {/* Additional SEO */}
         <meta name="robots" content="index, follow" />
@@ -105,7 +106,7 @@ const ArticlePage: React.FC = () => {
         <meta name="distribution" content="global" />
         
         {/* Canonical URL */}
-        <link rel="canonical" href={`https://jara-safety-nets.vercel.app/blog/${article.slug}`} />
+        <link rel="canonical" href={`https://tajsafetynets.in/blog/${article.slug}`} />
         
         {/* Structured Data */}
         <script type="application/ld+json">

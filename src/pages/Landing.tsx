@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { motion } from 'framer-motion';
 import { 
   Shield, 
@@ -90,6 +91,22 @@ const Landing: React.FC = () => {
   ];
 
   return (
+    <>
+      <Helmet>
+        <title>Safety Nets Installation with Quality Assurance | Taj Enterprises & Safety Nets Hyderabad</title>
+        <meta name="description" content="Get premium safety nets installation in Hyderabad with Taj Enterprises & Safety Nets. Quality assured materials, free site survey, 5+ year warranty, professional installation team. Protect lives and property with weather resistant safety solutions. Serving Banjara Hills, Jubilee Hills, Gachibowli, HITEC City, Secunderabad, Kondapur, Madhapur, Begumpet, Ameerpet, Kukatpally, Miyapur, Chandanagar, Serilingampally, Manikonda, Financial District, Nanakramguda, Kokapet, Tellapur, Raidurg. ☎ +91 8790839401" />
+        <meta name="keywords" content="safety nets Hyderabad, pigeon safety nets, invisible grills, mosquito doors, artificial grass, cricket nets, balcony grills, roof waterproofing, cloth hangers, wallpapers, construction safety nets, nursery shade nets, children safety nets, folding aluminium mosquito door, safety net installation, quality assured safety nets, free site survey, professional safety nets, Taj Enterprises & Safety Nets, Banjara Hills, Jubilee Hills, Gachibowli, HITEC City, Secunderabad, Kondapur, Madhapur, Begumpet, Ameerpet, Kukatpally, Miyapur, Chandanagar, Serilingampally, Manikonda, Financial District, Nanakramguda, Kokapet, Tellapur, Raidurg, safety nets near me, best safety nets Hyderabad" />
+        <meta property="og:title" content="Safety Nets Installation with Quality Assurance | Taj Enterprises & Safety Nets Hyderabad" />
+        <meta property="og:description" content="Get premium safety nets installation in Hyderabad. Quality assured materials, free site survey, 5+ year warranty, professional installation. ☎ +91 8790839401" />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://tajsafetynets.in/landing" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Safety Nets Installation with Quality Assurance | Taj Enterprises & Safety Nets Hyderabad" />
+        <meta name="twitter:description" content="Get premium safety nets installation in Hyderabad. Quality assured materials, free site survey, 5+ year warranty. ☎ +91 8790839401" />
+        <meta name="robots" content="index, follow" />
+        <meta name="author" content="Taj Enterprises & Safety Nets" />
+        <link rel="canonical" href="https://tajsafetynets.in/landing" />
+      </Helmet>
     <div className="min-h-screen bg-gradient-to-br from-blue-900 via-blue-800 to-green-800 w-full overflow-x-hidden">
       {/* Header */}
       <header className="bg-white/10 backdrop-blur-sm border-b border-white/20 sticky top-0 z-50 w-full">
@@ -590,6 +607,7 @@ const Landing: React.FC = () => {
         </div>
       )}
     </div>
+    </>
   );
 };
 
